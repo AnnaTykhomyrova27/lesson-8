@@ -1,0 +1,135 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    background-color: #f5f1f0;
+    font-family: "Noto Sans";
+    margin: auto;
+}
+.rabbit{
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+    font-family: "Shantell Sans";
+    padding: 0.5% 3% 0.5% 3%;
+    border-bottom: 2px solid #efdad8;
+    box-shadow: 0px 0px 3px #efdad8,
+                0px 0px 5px #efdad8,
+                0px 0px 7px #efdad8,
+                0px 0px 9px #efdad8;
+}
+.logo{
+    display: flex;
+}
+.logo h1{
+    margin: auto;
+    padding-left: 20px;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: 400;
+}
+.main-block{
+   margin: 0% 10% 0% 10%; 
+}
+.product-card{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(255, 255, 255);
+    border-radius: 10px;
+    margin-bottom: 1rem;
+    padding-left: 25px;
+    padding-right: 25px;
+    box-shadow: 0px 0px 3px #a2a3a3,
+                0px 0px 5px #a2a3a3,
+                0px 0px 7px #a2a3a3,
+                0px 0px 9px #a2a3a3;
+}
+.product-card > img{
+    width: 100px;
+    border-radius: 10px;
+    margin-right: 20px;
+}
+.product-inform{
+    width: 65%;
+}
+.product-inform > span{
+    font-size: 14px;
+    margin-right: 20%;
+    margin-top: 20%;
+}
+.name-card{
+    font-size: 20px;
+    font-weight: 600;
+    font-style: italic;
+}
+.product-description{
+    font-size: 12px;
+}
+.price{
+    font-size: 20px;
+    color: #197e1c;
+    font-weight: 600;
+}
+.proposal-price{
+   font-size: 10px;
+}
+.button{
+   font-size: 14px;
+   border: 10px solid orange; 
+   background-color: orange;
+   color: #f8f8f8;
+   border-radius: 5px;
+   text-align: center;
+}
+.button-2{
+   font-size: 14px;
+   border: 10px solid rgb(83, 143, 46); 
+   background-color: rgb(83, 143, 46);
+   color: #f8f8f8;
+   border-radius: 5px;
+   text-align: center;
+}
+footer{
+    text-align: center;
+    padding-bottom: 2rem;
+    padding-top: 2rem;
+    margin-top: 2rem;
+    font-family: "Shantell Sans";
+    font-size: 20px;
+    border-bottom: 2px solid #efdad8;
+    box-shadow: 0px 0px 3px #efdad8,
+                0px 0px 5px #efdad8,
+                0px 0px 7px #efdad8,
+                0px 0px 9px #efdad8;
+}
+footer span{
+    margin-left: 3%;
+    margin-right: 3%;
+}
+.hiden{
+    opacity: 0;
+}
+.product-card:hover{
+    transform: scale(1.05);
+}
+.product-card:hover img {
+    transform: scale(1.4);
+}
+.product-card:hover .name-card {
+    font-size: 24px;
+    color: red;
+}
+.product-card:hover .hiden {
+    opacity: 1;
+}
